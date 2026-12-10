@@ -1,0 +1,11 @@
+# Created by setup or by using the app. None of this belongs in the repository.
+.env
+.runtime/
+.venv/
+engine/
+models/
+outputs/
+config.json
+engine.log
+__pycache__/
+*.part

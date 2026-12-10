@@ -85,3 +85,8 @@ Model selection and settings:
 [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) (MIT). Engine:
 [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp). Python setup:
 [uv](https://github.com/astral-sh/uv).
+
+## License
+
+The code in this repository is under the [MIT License](LICENSE). The models, the engine and
+the other downloads keep their own licences.
